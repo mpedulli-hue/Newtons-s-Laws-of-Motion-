@@ -1,1 +1,1 @@
-# Newtons-s-Laws-of-Motion-
+# Newton-Laws-of-Motion
